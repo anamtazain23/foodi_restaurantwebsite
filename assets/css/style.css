@@ -1,0 +1,326 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+
+
+*{
+    padding:0px;
+    margin: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Poppins", sans-serif;
+}
+
+ /* BANNER STYLING*/
+ 
+.banner{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgb(0,0,0,0.6),rgb(0,0,0,0.6)), url(../images/pic1.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+}
+
+.banner-logo{
+    color: white;
+    font-size: 75px;
+    margin-left: 50px;
+   
+}
+.banner-logo p span{
+    color: #b51595;
+}
+.nav-bar ul{
+    display: flex;
+}
+.nav-bar li{
+    margin-left: 30px ;
+    margin-right: 10px;
+}
+.nav-bar ul li a{
+    color: white;
+    font-size: 25px;
+    padding: 20px;
+    transition: 1s;
+}
+.nav-bar a:hover{
+    background-color: #524d4d91;
+}
+
+.banner-content{
+    width: 75%;
+    margin: 0 auto;
+    padding: 10%;
+
+}
+.banner-content h2{
+    color: rgb(255, 253, 253);
+    font-size: 43px;
+    text-align: center;
+}
+
+.banner-content p{
+    color: white;
+    text-align: center;
+    font-size: 17px;
+}
+.btn{
+    background-color: #b51595;
+    color: white;
+    padding: 15px 20px;
+    display: inline-block;
+    margin-top: 30px;
+    margin-left: 40%;
+    border-radius: 50px;
+    transition: 1s;
+    
+}
+
+.banner-content .btn:hover{
+    background-color: white;
+    color: #b51595;
+    letter-spacing: 1px;
+}
+
+/* ABOUT US STYLING */
+
+.main-content{
+    display: flex;
+    width: 100%;
+    padding: 100px;
+    
+    
+    text-align: justify;
+}
+
+.side-image img{
+    width: 45%;
+    height: 600px;
+    position: absolute;
+    margin-left: 45%;
+    transition-duration: 0.5s;
+}
+.side-image img:hover{
+    box-shadow: 0px 0px 7px 3px #b51595a7;
+}
+
+.side-content{
+    width: 47%;
+}
+
+.side-content h2{
+    font-size: 50px;
+    margin-left: 25px;
+}
+
+.side-content h2 span{
+    color: #b51595;
+    font-size: 75px;
+    margin-left: 30px;
+}
+
+.main-content p{ 
+    font-size: 20px;
+    margin-left: 35px;
+    
+}
+
+
+
+/* ABOUT US END */
+
+/* MENU SECTION START */
+
+.menu{
+    width: 100%;
+    padding: 100px;
+    text-align: center;
+}
+
+.menu-title{
+    width: 100%;
+    text-align: center;
+}
+.menu-title h2{
+    font-size: 50px;
+}
+.menu-title h2 span{
+    color: #b51595;
+    font-size: 75px;
+}
+.menu-title p{
+    font-size: 20px;
+    padding: 5px;
+}
+
+.menu-content{
+    width: 100%;
+    padding: 30px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    text-align: center;
+    /* border: 1px dotted #b51595; */
+    background-color: rgba(236, 233, 233, 0.485);
+}
+
+.menu-card{
+    width: 270px;
+    height: 390px;
+    padding: 10px;
+    transition-duration: 0.5s;
+
+}
+
+.menu-card img{
+    width: 100%;
+    height: 300px;
+}
+
+.menu-card:hover{
+    box-shadow: 0px 0px 7px 3px #b5159590;
+}
+.btn-menu{
+    display: inline-block;
+    margin-top: 20px;
+}
+.menu-btn{
+    /* display: flex;
+    width: 110px;
+    justify-content: center;
+    margin-left: 690px;
+    margin-top: 8px; */
+    padding: 15px 20px;
+    background-color: #b51595;
+    color: white;
+    border-radius: 45px;
+    transition: 1s;
+    
+}
+
+.menu-btn:hover{
+    background-color:black;
+    color: white;
+    letter-spacing: 1px;
+}
+
+
+/* M3NU SECTION END */
+
+/* TESTIMONIAL SECTION START  */
+.testimonial{
+    width: 100%;
+    padding: 100px;
+    text-align: center;
+}
+.chef-title{
+    width: 100%;
+}
+.chef-title h2{
+    font-size: 50px;
+    text-align: center;
+}
+.chef-title h2 span{
+    font-size: 75px;
+    color: #b51595;
+}
+.chef-title p{
+    font-size: 20px;
+    padding: 8px;
+}
+.chef-content{
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    background-color: rgba(236, 233, 233, 0.485);
+}
+.chef-card{
+    width: 290px;
+    height: 390px; 
+    padding: 10px;
+    margin: 30px; 
+    overflow: hidden; 
+    transition-duration: 0.5s;
+}
+.chef-card img{
+    width: 100%;
+    height: 300px;
+    transition-duration: 1s;
+}
+.chef-card img:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.chef-card h2{
+    padding: 10px;
+}
+.chef-card:hover{
+    box-shadow: 0px 0px 7px 3px #b51595aa;
+}
+
+/* TESTIMONIAL SECTION END */
+
+/* FOOTER STARRT */
+.footer{
+    width: 100%;
+    /* height: 450px; */
+    padding: 45px;
+    background-color: black;
+    color: white;
+    
+
+}
+.footer-content{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.box1{
+    width: 450px;
+    height: 270px;
+    padding: 50px;
+    margin: 15px;
+    border-radius: 10px;
+    background-color: rgba(74, 74, 74, 0.447);
+    text-align: center;
+}
+.box1 h2{
+    font-size: 30px;
+    color: #b51595;
+}
+.box1 h2 span{
+    color: white;
+}
+.box1 ul li a{
+    color: white;
+}
+.box1 a:hover{
+    color: #b51595;
+}
+.box1 i{
+    font-size: 25px;
+    padding: 8px;
+}
+.box1 i:hover{
+    color: #b51595;
+    cursor: pointer;
+}
+.copyright p{
+    text-align: center;
+}
+
+/* FOOTER END *
